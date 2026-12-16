@@ -1,8 +1,8 @@
-\# Standard Deviation: Descriptive Statistical Analysis
+# Standard Deviation: Descriptive Statistical Analysis
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -14,87 +14,73 @@ The objective is to develop a practical understanding of measures of central ten
 
 
 
-\## 2. Technical Concepts
+## 2. Technical Concepts
 
 
 
-\- Arithmetic mean
+- Arithmetic mean
 
-\- Population variance
+- Population variance
 
-\- Population standard deviation
+- Population standard deviation
 
-\- Measures of central tendency
+- Measures of central tendency
 
-\- Measures of dispersion
+- Measures of dispersion
 
-\- Data variability
+- Data variability
 
-\- Statistical interpretation
-
-
-
-\## 3. Tools and Technologies
+- Statistical interpretation
 
 
 
-\- Microsoft Excel
-
-\- Descriptive statistics
-
-\- Data visualization
-
-\- Git and GitHub
-
-\- Markdown documentation
+## 3. Tools and Technologies
 
 
 
-\## 4. Dataset Description
+- Microsoft Excel
+
+- Descriptive statistics
+
+- Data visualization
+
+- Git and GitHub
+
+- Markdown documentation
+
+
+
+## 4. Dataset Description
 
 
 
 The dataset contains hypothetical observations representing the number of books read by eight students over one month.
 
 
-
 | Student ID | Number of Books Read (X) |
-
 |---|---:|
-
 | 1 | 2 |
-
 | 2 | 4 |
-
 | 3 | 4 |
-
 | 4 | 4 |
-
 | 5 | 5 |
-
 | 6 | 5 |
-
 | 7 | 7 |
-
 | 8 | 9 |
 
 
 
-\### Variable Description
+### Variable Description
 
 
 
 | Variable | Description | Data Type |
-
 |---|---|---|
-
 | Student ID | Unique identifier for each observation | Categorical (nominal) |
-
 | Number of Books Read (X) | Number of books read by each student during one month | Numerical (discrete) |
 
 
-
-\### Data Source
+### Data Source
 
 
 
@@ -102,7 +88,7 @@ Per Scholas — AI-Native Business Intelligence, Guided Lab 330.2.2: Standard De
 
 
 
-\## 5. Analytical Methodology
+## 5. Analytical Methodology
 
 
 
@@ -110,21 +96,21 @@ The analysis follows a structured statistical workflow:
 
 
 
-1\. Organize the dataset in Microsoft Excel.
+1. Organize the dataset in Microsoft Excel.
 
-2\. Calculate the arithmetic mean of the dataset.
+2. Calculate the arithmetic mean of the dataset.
 
-3\. Calculate the difference between each observation and the mean.
+3. Calculate the difference between each observation and the mean.
 
-4\. Square each difference.
+4. Square each difference.
 
-5\. Calculate the average of the squared differences to obtain the population variance.
+5. Calculate the average of the squared differences to obtain the population variance.
 
-6\. Calculate the square root of the population variance to obtain the population standard deviation.
+6. Calculate the square root of the population variance to obtain the population standard deviation.
 
-7\. Calculate the lower and upper reference values using the mean minus and plus one standard deviation.
+7. Calculate the lower and upper reference values using the mean minus and plus one standard deviation.
 
-8\. Visualize and interpret the statistical results.
+8. Visualize and interpret the statistical results.
 
 
 
@@ -132,29 +118,21 @@ Population-based formulas are used to remain consistent with the guided lab meth
 
 
 
-\## 6. Key Findings
+## 6. Key Findings
 
 
 
 | Statistical Measure | Value |
-
 |---|---:|
-
 | Population Size (N) | 8 |
-
 | Mean | 5.00 |
-
 | Population Variance | 4.00 |
-
 | Population Standard Deviation | 2.00 |
-
 | Mean − SD | 3.00 |
-
 | Mean + SD | 7.00 |
 
 
-
-\## 7. Data Visualization
+## 7. Data Visualization
 
 
 
@@ -162,7 +140,7 @@ A column chart is used to visualize the distribution of individual observations 
 
 
 
-\### 7.1. Column Chart with Mean and Standard Deviation Reference Lines
+### 7.1. Column Chart with Mean and Standard Deviation Reference Lines
 
 
 
@@ -174,13 +152,13 @@ The visualization facilitates the identification of individual observations abov
 
 
 
-!\[Distribution of Books Read](books\_read\_mean\_standard\_deviation.png)
+![Distribution of Books Read](books_read_mean_standard_deviation.png)
 
 
 
 
 
-\### 7.2. Future Visualization Enhancement
+### 7.2. Future Visualization Enhancement
 
 
 
@@ -188,11 +166,11 @@ A dot plot will be developed using Microsoft Excel to provide a complementary re
 
 
 
-\## 8. Statistical Interpretation
+## 8. Statistical Interpretation
 
 
 
-\### 8.1. Interpretation of the Mean
+### 8.1. Interpretation of the Mean
 
 
 
@@ -208,7 +186,7 @@ Although the mean provides a useful reference point for comparing individual rea
 
 
 
-\### 8.2. Interpretation of the Standard Deviation
+### 8.2. Interpretation of the Standard Deviation
 
 
 
@@ -224,7 +202,7 @@ However, without an appropriate benchmark or comparative dataset, the standard d
 
 
 
-\### 8.3. Business Applications
+### 8.3. Business Applications
 
 
 
@@ -238,13 +216,13 @@ Businesses can use standard deviation to:
 
 
 
-\- \*\*Evaluate performance:\*\* Assess the consistency of sales, revenue, employee productivity, and operational performance.
+- **Evaluate performance:** Assess the consistency of sales, revenue, employee productivity, and operational performance.
 
-\- \*\*Assess variability:\*\* Identify fluctuations in business metrics and investigate potential causes of unusual performance.
+- **Assess variability:** Identify fluctuations in business metrics and investigate potential causes of unusual performance.
 
-\- \*\*Support risk assessment:\*\* Evaluate uncertainty associated with revenue, customer demand, and operational costs.
+- **Support risk assessment:** Evaluate uncertainty associated with revenue, customer demand, and operational costs.
 
-\- \*\*Support data-driven decision-making:\*\* Improve resource allocation, inventory management, budgeting, and operational planning.
+- **Support data-driven decision-making:** Improve resource allocation, inventory management, budgeting, and operational planning.
 
 
 
@@ -260,67 +238,67 @@ Combining the mean and standard deviation enables business analysts to evaluate 
 
 
 
-\## 9. Limitations
+## 9. Limitations
 
 
 
-\- The dataset contains only eight observations.
+- The dataset contains only eight observations.
 
-\- The data are hypothetical and intended for educational purposes.
+- The data are hypothetical and intended for educational purposes.
 
-\- The analysis is descriptive rather than inferential.
+- The analysis is descriptive rather than inferential.
 
-\- The findings cannot be generalized to real-world business operations without additional data and validation.
-
-
-
-\## 10. How to Reproduce the Analysis
+- The findings cannot be generalized to real-world business operations without additional data and validation.
 
 
 
-\[View the Excel Workbook](https://1drv.ms/x/c/cfa519409e5f6b99/IQBs-kE-BKMBRJwb5cUUMnFVAbvEuXDZIML9kkMX22P6xL8?e=DQcV15)
+## 10. How to Reproduce the Analysis
 
 
 
-1\. Download the Excel workbook from this repository.
-
-2\. Open the workbook using Microsoft Excel.
-
-3\. Review the original dataset and statistical formulas.
-
-4\. Verify the calculated mean, population variance, and population standard deviation.
-
-5\. Examine the column chart.
-
-6\. Interpret the results.
+[View the Excel Workbook](https://1drv.ms/x/c/cfa519409e5f6b99/IQBs-kE-BKMBRJwb5cUUMnFVAbvEuXDZIML9kkMX22P6xL8?e=DQcV15)
 
 
 
-\## 11. Skills Demonstrated
+1. Download the Excel workbook from this repository.
+
+2. Open the workbook using Microsoft Excel.
+
+3. Review the original dataset and statistical formulas.
+
+4. Verify the calculated mean, population variance, and population standard deviation.
+
+5. Examine the column chart.
+
+6. Interpret the results.
 
 
 
-\- Quantitative analysis
-
-\- Descriptive statistics
-
-\- Microsoft Excel
-
-\- Statistical interpretation
-
-\- Data visualization
-
-\- Analytical reasoning
-
-\- Analytical communication
-
-\- Technical documentation
-
-\- Version control
+## 11. Skills Demonstrated
 
 
 
-\## Acknowledgment
+- Quantitative analysis
+
+- Descriptive statistics
+
+- Microsoft Excel
+
+- Statistical interpretation
+
+- Data visualization
+
+- Analytical reasoning
+
+- Analytical communication
+
+- Technical documentation
+
+- Version control
+
+
+
+## Acknowledgment
 
 
 
